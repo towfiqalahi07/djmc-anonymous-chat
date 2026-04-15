@@ -1,0 +1,126 @@
+
+> djmc-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 547ms
+
+○ Compiling /onboarding ...
+ GET /onboarding 200 in 7.9s (next.js: 6.8s, application-code: 1172ms)
+ GET / 307 in 907ms (next.js: 741ms, application-code: 166ms)
+ GET /onboarding 200 in 100ms (next.js: 4ms, application-code: 97ms)
+ GET /stream 200 in 856ms (next.js: 767ms, application-code: 88ms)
+ GET /signals 200 in 1455ms (next.js: 1337ms, application-code: 118ms)
+ GET /wander 200 in 791ms (next.js: 717ms, application-code: 74ms)
+ GET /rooms 200 in 783ms (next.js: 724ms, application-code: 59ms)
+ GET /profile 200 in 696ms (next.js: 608ms, application-code: 89ms)
+⨯ ./src/app/onboarding/page.tsx:9:1
+Module not found: Can't resolve '@/lib/crypto'
+  [90m 7 |[0m [36mimport[0m { doc, setDoc, getDoc } [36mfrom[0m [32m"firebase/firestore"[0m;
+  [90m 8 |[0m [36mimport[0m { db } [36mfrom[0m [32m"@/lib/firebase"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { hashPin } [36mfrom[0m [32m"@/lib/crypto"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m
+  [90m11 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mOnboarding[0m() {
+  [90m12 |[0m   [36mconst[0m [step, setStep] = useState([35m1[0m);
+
+Import map: aliased to relative './src/lib/crypto' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/onboarding/page.tsx [Client Component Browser]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/onboarding/page.tsx [Client Component SSR]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/onboarding/page.tsx:9:1
+Module not found: Can't resolve '@/lib/crypto'
+  [90m 7 |[0m [36mimport[0m { doc, setDoc, getDoc } [36mfrom[0m [32m"firebase/firestore"[0m;
+  [90m 8 |[0m [36mimport[0m { db } [36mfrom[0m [32m"@/lib/firebase"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { hashPin } [36mfrom[0m [32m"@/lib/crypto"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m
+  [90m11 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mOnboarding[0m() {
+  [90m12 |[0m   [36mconst[0m [step, setStep] = useState([35m1[0m);
+
+Import map: aliased to relative './src/lib/crypto' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/onboarding/page.tsx [Client Component Browser]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/onboarding/page.tsx [Client Component SSR]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/onboarding/page.tsx:9:1
+Module not found: Can't resolve '@/lib/crypto'
+  [90m 7 |[0m [36mimport[0m { doc, setDoc, getDoc } [36mfrom[0m [32m"firebase/firestore"[0m;
+  [90m 8 |[0m [36mimport[0m { db } [36mfrom[0m [32m"@/lib/firebase"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { hashPin } [36mfrom[0m [32m"@/lib/crypto"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m
+  [90m11 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mOnboarding[0m() {
+  [90m12 |[0m   [36mconst[0m [step, setStep] = useState([35m1[0m);
+
+Import map: aliased to relative './src/lib/crypto' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/onboarding/page.tsx [Client Component Browser]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/onboarding/page.tsx [Client Component SSR]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/onboarding/page.tsx:9:1
+Module not found: Can't resolve '@/lib/crypto'
+  [90m 7 |[0m [36mimport[0m { doc, setDoc, getDoc } [36mfrom[0m [32m"firebase/firestore"[0m;
+  [90m 8 |[0m [36mimport[0m { db } [36mfrom[0m [32m"@/lib/firebase"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { hashPin } [36mfrom[0m [32m"@/lib/crypto"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m
+  [90m11 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mOnboarding[0m() {
+  [90m12 |[0m   [36mconst[0m [step, setStep] = useState([35m1[0m);
+
+Import map: aliased to relative './src/lib/crypto' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/onboarding/page.tsx [Client Component Browser]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/onboarding/page.tsx [Client Component SSR]
+    ./src/app/onboarding/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+✓ Compiled in 577ms
+ GET / 307 in 1649ms (next.js: 973ms, application-code: 675ms)
+ GET /onboarding 200 in 395ms (next.js: 40ms, application-code: 356ms)
+ GET /stream 200 in 136ms (next.js: 43ms, application-code: 93ms)
+ GET /signals 200 in 138ms (next.js: 33ms, application-code: 105ms)
+ GET /wander 200 in 111ms (next.js: 32ms, application-code: 79ms)
+ GET /rooms 200 in 80ms (next.js: 26ms, application-code: 54ms)
+ GET /profile 200 in 74ms (next.js: 23ms, application-code: 50ms)
